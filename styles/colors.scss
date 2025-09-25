@@ -1,0 +1,90 @@
+// colors.scss - Color system for Deliver X
+// ===========================================
+
+// Primary Colors
+$primary-color: #FF5722;
+$primary-hover: #E64A19;
+$primary-light: #FF8A65;
+$primary-dark: #D84315;
+
+// Text Colors
+$text-dark: #333333;
+$text-medium: #666666;
+$text-light: #999999;
+$text-white: #FFFFFF;
+
+// Background Colors
+$background-white: #FFFFFF;
+$background-light: #F8F9FA;
+$background-dark: #212529;
+
+// Border Colors
+$border-light: #E0E0E0;
+$border-medium: #CCCCCC;
+$border-dark: #999999;
+
+// State Colors
+$active-color: #FF5722;
+$hover-bg: #F5F5F5;
+$focus-color: #FF5722;
+$disabled-color: #CCCCCC;
+
+// Status Colors
+$success-color: #28A745;
+$warning-color: #FFC107;
+$error-color: #DC3545;
+$info-color: #17A2B8;
+
+// Shadow Colors
+$shadow-light: rgba(0, 0, 0, 0.1);
+$shadow-medium: rgba(0, 0, 0, 0.15);
+$shadow-dark: rgba(0, 0, 0, 0.25);
+
+// CSS Custom Properties (for browser compatibility)
+:root {
+  // Primary Colors
+  --primary-color: #{$primary-color};
+  --primary-hover: #{$primary-hover};
+  --primary-light: #{$primary-light};
+  --primary-dark: #{$primary-dark};
+  
+  // Text Colors
+  --text-dark: #{$text-dark};
+  --text-medium: #{$text-medium};
+  --text-light: #{$text-light};
+  --text-white: #{$text-white};
+  
+  // Background Colors
+  --background-white: #{$background-white};
+  --background-light: #{$background-light};
+  --background-dark: #{$background-dark};
+  
+  // Border Colors
+  --border-light: #{$border-light};
+  --border-medium: #{$border-medium};
+  --border-dark: #{$border-dark};
+  
+  // State Colors
+  --active-color: #{$active-color};
+  --hover-bg: #{$hover-bg};
+  --focus-color: #{$focus-color};
+  --disabled-color: #{$disabled-color};
+  
+  // Status Colors
+  --success-color: #{$success-color};
+  --warning-color: #{$warning-color};
+  --error-color: #{$error-color};
+  --info-color: #{$info-color};
+  
+  // Shadow Colors
+  --shadow-light: #{$shadow-light};
+  --shadow-medium: #{$shadow-medium};
+  --shadow-dark: #{$shadow-dark};
+}
+
+
+
+
+body {
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+}

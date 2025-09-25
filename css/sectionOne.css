@@ -1,0 +1,152 @@
+.section-container {
+  padding: 40px 20px;
+  padding-top: 80px;
+  background-color: #ffffff;
+}
+.section-container .column-a {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  margin-bottom: 60px;
+}
+.section-container .column-a .row-a {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+.section-container .column-a .row-a .row-a-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 90px;
+  opacity: 0;
+}
+.section-container .column-a .row-a .row-a-left.in-view {
+  animation: fadeInLeft 0.8s ease forwards;
+}
+.section-container .column-a .row-a .row-a-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.section-container .column-a .row-a .row-a-right img {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  border-radius: 8px;
+  opacity: 0;
+}
+.section-container .column-a .row-a .row-a-right.in-view img {
+  animation: fadeInImage 0.8s ease forwards 0.2s;
+}
+.section-container .column-a .row-b {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+}
+.section-container .column-a .row-b .box {
+  flex: 1;
+  background-color: #fff;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.section-container .column-a .row-b .box .box-content {
+  opacity: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+.section-container .column-a .row-b .box.in-view .box-content {
+  animation: fadeInImage 0.8s ease forwards;
+}
+.section-container .column-a .row-b .box.in-view:nth-child(1) .box-content {
+  animation-delay: 0.2s;
+}
+.section-container .column-a .row-b .box.in-view:nth-child(2) .box-content {
+  animation-delay: 0.4s;
+}
+.section-container .column-a .row-b .box.in-view:nth-child(3) .box-content {
+  animation-delay: 0.6s;
+}
+.section-container .column-a .row-b .box.in-view:nth-child(4) .box-content {
+  animation-delay: 0.8s;
+}
+.section-container .image-container {
+  position: relative;
+  width: 524px;
+  height: 590px;
+  border-radius: 10px;
+  margin: 0 auto;
+  opacity: 0;
+  transform: scale(0.95);
+}
+.section-container .image-container .bg-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.section-container .image-container .overlay {
+  position: absolute;
+  width: 236px;
+  height: 276px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+.section-container .image-container .overlay.overlay1 {
+  top: 200px;
+  left: -40px;
+}
+.section-container .image-container .overlay.overlay2 {
+  bottom: -100px;
+  right: 20px;
+  width: 288px;
+  height: 118px;
+}
+.section-container .image-container.in-view {
+  animation: fadeInImage 1s ease forwards 0.2s;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .section-container .column-a .row-a {
+    flex-direction: column;
+  }
+  .section-container .column-a .row-b {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .section-container .column-a .row-b .box {
+    width: 100%;
+  }
+}
+/* Keyframes */
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+@keyframes fadeInImage {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/*# sourceMappingURL=sectionOne.css.map */

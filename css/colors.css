@@ -1,0 +1,33 @@
+:root {
+  --primary-color: #FF5722;
+  --primary-hover: #E64A19;
+  --primary-light: #FF8A65;
+  --primary-dark: #D84315;
+  --text-dark: #333333;
+  --text-medium: #666666;
+  --text-light: #999999;
+  --text-white: #FFFFFF;
+  --background-white: #FFFFFF;
+  --background-light: #F8F9FA;
+  --background-dark: #212529;
+  --border-light: #E0E0E0;
+  --border-medium: #CCCCCC;
+  --border-dark: #999999;
+  --active-color: #FF5722;
+  --hover-bg: #F5F5F5;
+  --focus-color: #FF5722;
+  --disabled-color: #CCCCCC;
+  --success-color: #28A745;
+  --warning-color: #FFC107;
+  --error-color: #DC3545;
+  --info-color: #17A2B8;
+  --shadow-light: rgba(0, 0, 0, 0.1);
+  --shadow-medium: rgba(0, 0, 0, 0.15);
+  --shadow-dark: rgba(0, 0, 0, 0.25);
+}
+
+body {
+  font-family: "Montserrat", Arial, Helvetica, sans-serif;
+}
+
+/*# sourceMappingURL=colors.css.map */

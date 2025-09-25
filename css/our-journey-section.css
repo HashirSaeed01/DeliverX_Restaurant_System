@@ -1,0 +1,84 @@
+.our-journey-section {
+  padding: 60px 20px;
+  background-color: #ffffff;
+}
+.our-journey-section .journey-row {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+.our-journey-section .journey-row .journey-column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.our-journey-section .journey-row .left-column {
+  top: 100px;
+  align-self: flex-start;
+}
+.our-journey-section .journey-row .left-column button.journey-btn {
+  margin-top: 20px;
+  padding: 22px 20px;
+  font-size: 16px;
+  font-weight: 700;
+  border: none;
+  border-radius: 10px;
+  background-color: #FF5722;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  width: 200px;
+}
+.our-journey-section .journey-row .left-column button.journey-btn:hover {
+  background-color: #E64A19;
+}
+.our-journey-section .journey-row .right-column {
+  flex: 1;
+  max-height: 80vh;
+  overflow-y: auto;
+  padding-right: 8px;
+}
+.our-journey-section .journey-row .right-column .journey-box {
+  background-color: #fff;
+  border: 1px solid #E0E0E0;
+  border-radius: 20px;
+  padding: 50px 40px;
+  height: 300px;
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.our-journey-section .journey-row .right-column .journey-box p {
+  text-align: left;
+}
+.our-journey-section .journey-row .right-column::-webkit-scrollbar-track {
+  background: transparent;
+}
+.our-journey-section .journey-row .right-column::-webkit-scrollbar-thumb {
+  background-color: rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+}
+.our-journey-section .journey-row .right-column {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.our-journey-section .journey-row .right-column::-webkit-scrollbar {
+  display: none;
+}
+@media (max-width: 768px) {
+  .our-journey-section .journey-row {
+    flex-direction: column;
+  }
+  .our-journey-section .journey-row .left-column {
+    position: static;
+  }
+  .our-journey-section .journey-row .right-column {
+    max-height: none;
+    overflow-y: visible;
+    padding-right: 0;
+  }
+}
+
+/*# sourceMappingURL=our-journey-section.css.map */

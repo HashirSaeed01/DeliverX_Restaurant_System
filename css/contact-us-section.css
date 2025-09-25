@@ -1,0 +1,105 @@
+.contact-us-section {
+  padding: 60px 20px;
+  background-color: #fff;
+}
+.contact-us-section .row-a {
+  display: flex;
+  flex-wrap: wrap;
+}
+.contact-us-section .row-a > div {
+  flex: 1 1 250px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.contact-us-section .row-a .column-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 30px;
+}
+.contact-us-section .row-a {
+  /* Column B inside Column A */
+}
+.contact-us-section .row-a .column-b {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  flex-wrap: wrap;
+  gap: 20px;
+  max-height: 200px;
+  overflow: hidden;
+  column-gap: 60px;
+  /* extra distance between wrapped columns */
+}
+.contact-us-section .row-a .column-b p {
+  font-size: 18px;
+  color: #7b7b7b;
+  font-weight: 500;
+}
+.contact-us-section .row-a .column-b p:hover {
+  color: #ff5634;
+  cursor: pointer;
+}
+.contact-us-section .row-a {
+  /* Column C */
+}
+.contact-us-section .row-a .column-c {
+  margin-left: 140px;
+  margin-right: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.contact-us-section .row-a .column-c p {
+  font-size: 18px;
+  color: #7b7b7b;
+  font-weight: 500;
+}
+.contact-us-section .row-a .column-c p:hover {
+  color: #ff5634;
+  cursor: pointer;
+}
+.contact-us-section .row-a .column-c .highlight-link {
+  font-size: 20px;
+  font-weight: 600;
+  color: #ff5634;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.contact-us-section .row-a {
+  /* Column D */
+}
+.contact-us-section .row-a .column-d {
+  justify-self: flex-end;
+  margin-left: 40px;
+}
+.contact-us-section .row-a .column-d .grid-2x2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, auto);
+  gap: 28px;
+}
+.contact-us-section .row-a .column-d .grid-2x2 .grid-box .row-in-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.contact-us-section .row-a .column-d .grid-2x2 .grid-box .row-in-box p {
+  font-size: 18px;
+  color: #121212;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+@media (max-width: 768px) {
+  .contact-us-section .row-a {
+    flex-direction: column;
+    gap: 24px;
+  }
+  .contact-us-section .row-a .column-b p {
+    flex: 1 0 45%;
+  }
+}
+
+/*# sourceMappingURL=contact-us-section.css.map */

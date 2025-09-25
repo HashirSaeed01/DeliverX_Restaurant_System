@@ -1,0 +1,127 @@
+.contact-us-section {
+
+
+
+  padding: 60px 20px;
+  background-color: #fff;
+
+  .row-a {
+    display: flex;
+    flex-wrap: wrap;
+
+    >div {
+      flex: 1 1 250px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .column-title {
+      font-size: 20px;
+      font-weight: 600;
+      color: #333;
+      margin-bottom: 30px;
+    }
+
+    /* Column B inside Column A */
+    .column-b {
+      margin-top: 12px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      flex-wrap: wrap;
+      gap: 20px;
+      max-height: 200px; // short height
+      overflow: hidden;
+      column-gap: 60px;
+      /* extra distance between wrapped columns */
+
+
+      p {
+        font-size: 18px;
+        color: #7b7b7b;
+        font-weight: 500;
+
+
+
+      }
+
+      p:hover {
+        color: #ff5634; // highlight color
+        cursor: pointer;
+      }
+    }
+
+    /* Column C */
+    .column-c {
+
+      margin-left: 140px;
+      margin-right: 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+
+      p {
+        font-size: 18px;
+        color: #7b7b7b;
+        font-weight: 500;
+
+      }
+
+      p:hover {
+        color: #ff5634; // highlight color
+        cursor: pointer;
+      }
+
+      .highlight-link {
+        font-size: 20px;
+        font-weight: 600;
+        color: #ff5634;
+        text-decoration: underline;
+        cursor: pointer;
+      }
+    }
+
+    /* Column D */
+    .column-d {
+      justify-self: flex-end;
+      margin-left: 40px;
+
+      .grid-2x2 {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, auto);
+        gap: 28px;
+
+        .grid-box {
+          .row-in-box {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+
+
+
+            p {
+
+              font-size: 18px;
+              color: #121212;
+              font-weight: 600;
+              margin-bottom: 6px;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    .row-a {
+      flex-direction: column;
+      gap: 24px;
+
+      .column-b p {
+        flex: 1 0 45%;
+      }
+    }
+  }
+}
